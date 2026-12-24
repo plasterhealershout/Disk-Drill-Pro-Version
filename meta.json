@@ -1,0 +1,23 @@
+{
+  "repo": "disk-drill-pro-for-windows",
+  "product": "Disk Drill",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://toolix.me/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "disk-drill",
+    "disk-drill-pro",
+    "data-recovery",
+    "file-recovery",
+    "deleted-files",
+    "storage-management",
+    "windows-utility"
+  ],
+  "site": "toolix.me",
+  "product_title": "Disk Drill Pro Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
